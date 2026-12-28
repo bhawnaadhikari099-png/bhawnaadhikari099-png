@@ -22,31 +22,8 @@
 
 ## 🌊 About Me
 
-```python
-class BhawnaAdhikari:
-    def __init__(self):
-        self.education = "B.Tech CSE @ IGDTUW"
-        self.role = "Aspiring AI Engineer"
-        self.interests = [
-            "Artificial Intelligence",
-            "Generative AI",
-            "Agentic AI",
-            "Machine Learning",
-            "Software Development"
-        ]
-        self.currently_learning = [
-            "LLMs",
-            "Computer Vision",
-            "AI Engineering"
-        ]
-        self.dsa_language = "Java"
-
-    def goal(self):
-        return "Build intelligent solutions to real-world problems"
-```
-
 - 🎓 Computer Science undergraduate at IGDTUW.
-- 🤖 Exploring Generative AI, LLMs and Agentic AI.
+- 🤖 Exploring Generative AI, LLMs and Agentic AI
 - 💻 Practising Data Structures and Algorithms using Java.
 - 🌱 Currently learning Computer Vision and AI Engineering.
 - 🚀 Passionate about building meaningful AI-powered applications.
