@@ -112,17 +112,7 @@
 <!-- ================= GITHUB TROPHIES ================= -->
 
 
-## 🏆 GitHub Achievements
 
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/bhawnaadhikari099-png?style=for-the-badge&logo=github&label=Followers&color=176B87"/>
-
-<img src="https://img.shields.io/github/stars/bhawnaadhikari099-png?style=for-the-badge&logo=github&label=Stars&color=176B87"/>
-
-</div>
-
----
 
 
 
