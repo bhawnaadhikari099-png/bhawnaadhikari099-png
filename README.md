@@ -160,3 +160,20 @@
 <!-- ================= FOOTER ================= -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:176B87,100:0B192C&height=120&section=footer"/>
+
+
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/bhawna-adhikari-b43020366/">
+  <img src="https://img.shields.io/badge/LinkedIn-0B192C?style=for-the-badge&logo=linkedin&logoColor=7DD3FC"/>
+</a>
+
+<a href="https://github.com/bhawnaadhikari099-png">
+  <img src="https://img.shields.io/badge/GitHub-0B192C?style=for-the-badge&logo=github&logoColor=7DD3FC"/>
+</a>
+
+</div>
+
