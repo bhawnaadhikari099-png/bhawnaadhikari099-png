@@ -109,6 +109,19 @@
 
 ---
 
+<!-- ================= GITHUB TROPHIES ================= -->
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=bhawnaadhikari099-png&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+
 <!-- ================= ACTIVITY GRAPH ================= -->
 
 ## 📈 Contribution Activity
