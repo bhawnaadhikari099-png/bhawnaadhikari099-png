@@ -118,18 +118,7 @@
 </div>
 
 ---
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/bhawnaadhikari099-png/bhawnaadhikari099-png/output/github-snake.svg" alt="Contribution Snake"/>
-</div>
-
-
 <!-- ================= LEETCODE ================= -->
-
 ## 🧩 LeetCode Statistics
 
 <div align="center">
@@ -149,6 +138,29 @@
 ---
 
 ---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/bhawnaadhikari099-png/bhawnaadhikari099-png/output/github-snake.svg" alt="Contribution Snake"/>
+</div>
+
+---
+
+## 🌌 3D Contribution Graph
+
+<div align="center">
+
+<img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph"/>
+
+</div>
+
+---
+
+
+
 
 <!-- ================= CONNECT ================= -->
 
