@@ -95,21 +95,22 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhawnaadhikari099-png&show_icons=true&bg_color=0B192C&title_color=7DD3FC&text_color=E0F2FE&icon_color=38BDF8&border_color=176B87&rank_icon=github"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhawnaadhikari099-png&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhawnaadhikari099-png&layout=compact&bg_color=0B192C&title_color=7DD3FC&text_color=E0F2FE&border_color=176B87"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhawnaadhikari099-png&theme=github_dark" alt="Most Used Languages"/>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=bhawnaadhikari099-png&background=0B192C&border=176B87&stroke=176B87&ring=38BDF8&fire=7DD3FC&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=bhawnaadhikari099-png&background=0B192C&border=176B87&stroke=176B87&ring=38BDF8&fire=7DD3FC&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8"/>
+
 </div>
 
 ---
 
-<!-- ================= GITHUB TROPHIES ================= -->
 
 
 
