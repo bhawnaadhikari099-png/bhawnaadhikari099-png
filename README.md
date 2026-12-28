@@ -152,6 +152,29 @@
 
 <!-- ================= CONNECT ================= -->
 
+
+## ⚡ Currently Working On
+
+| Domain | Current Focus |
+| :--- | :--- |
+| 🧠 AI Engineering | LLMs, Generative AI and Agentic AI |
+| 👁️ Computer Vision | OpenCV and real-time image processing |
+| ⚙️ Backend Development | FastAPI, Pydantic and REST APIs |
+| 💻 Problem Solving | Data Structures and Algorithms in Java |
+| 🤖 AI Applications | Building intelligent, real-world applications |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Learning-Continuously-0B192C?style=for-the-badge&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/Building-AI_Solutions-176B87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open_To-Internships-0B192C?style=for-the-badge"/>
+
+</div>
+
+---
+
+
+
 ## 🌐 Connect With Me
 
 <div align="center">
