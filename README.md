@@ -127,6 +127,27 @@
   <img width="100%" src="https://raw.githubusercontent.com/bhawnaadhikari099-png/bhawnaadhikari099-png/output/github-snake.svg" alt="Contribution Snake"/>
 </div>
 
+
+<!-- ================= LEETCODE ================= -->
+
+## 🧩 LeetCode Statistics
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Bhawnaadhikari/">
+  <img src="https://leetcard.jacoblin.cool/Bhawnaadhikari?theme=dark&font=Fira_Code&ext=heatmap&colors=0B192C,176B87,E0F2FE,7DD3FC,38BDF8,2DD4BF,FBBF24,FB7185&radius=10" alt="LeetCode Statistics"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Bhawnaadhikari/">
+  <img src="https://img.shields.io/badge/LeetCode-0B192C?style=for-the-badge&logo=leetcode&logoColor=7DD3FC"/>
+</a>
+
+</div>
+
+---
+
 ---
 
 <!-- ================= CONNECT ================= -->
